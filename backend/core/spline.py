@@ -8,7 +8,7 @@ StrokeSpline: 3D cubic spline with arc-length parameterization
 import numpy as np
 from typing import List, Tuple, Optional
 from scipy.interpolate import CubicSpline, splprep, splev
-from scipy.integrate import cumtrapz
+from scipy.integrate import cumulative_trapezoid
 
 
 class StrokeSpline:
